@@ -8,8 +8,7 @@ function App() {
   return (
    <>
       <Navbar></Navbar>
-      
-      <Course/>
+      <Course></Course>
 
 </>
 
