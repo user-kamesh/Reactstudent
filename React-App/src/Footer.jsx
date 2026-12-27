@@ -3,22 +3,21 @@ function Footer(){
 
 let footerStyle={
     backgroundColor:"#969295",
-    position:"relative",
-    height:"120px",
-    width:"100%",
-    margin:"0px",
-    paddingBottom:"0px",
-    Position:"bottom",
-    marginBottom :"0px",
-      marginTop: "auto",
+    marginTop: "auto",
+    padding:"15px",
+    height:"20px",
+    paddingBottom:"45px",
+    marginBottom:"0px",
+    
 }
 
 let pstyle={
+     backgroundColor:"#969295",
     textAlign:"center",
-    paddingTop:"100px",
+    paddingTop:"0px",
     color:"white",
-    paddingBottom:"115px",
-    marginBottom:"0px",
+paddingBottom:"20px",
+    color:"black",
 }
 
     return(

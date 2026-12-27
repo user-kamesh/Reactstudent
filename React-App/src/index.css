@@ -1,0 +1,23 @@
+#root {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+* {
+    margin: 0;
+    padding: 0;
+    /* box-sizing: border-box; */
+    background-color: #d8d4d4;
+}
+.one,.two,.three,.four,.five,.six{
+  background-color: #e0a9d4;
+  /* background-color: lightblue; */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 25px;
+}
+
+.container {
+    
+}

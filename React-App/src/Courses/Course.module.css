@@ -1,4 +1,10 @@
 .course{
     background-color: #e0a9d4;
     min-height: 45vh;
+    padding:70px;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    grid-template-rows: repeat(3, 100px);
+    gap: 10px;
+    
 }
