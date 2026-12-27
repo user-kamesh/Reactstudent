@@ -1,7 +1,8 @@
 
 import './App.css'
 import Navbar from './navbar'
-import Course from './Course';
+import Course from './Courses/Course';
+import Footer from './Footer';
 function App() {
   
   
@@ -9,6 +10,7 @@ function App() {
    <>
       <Navbar></Navbar>
       <Course></Course>
+      <Footer></Footer>
 
 </>
 

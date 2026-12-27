@@ -1,3 +1,5 @@
+import styles from './Course.module.css';
+
 const course1="FrontEnd-Development";
 const course2="BackEnd-Development";
 const course3="FullStack-Development";
@@ -7,7 +9,7 @@ const course6="ArtificialIntelligence";
 
 function Course(){
     return(
-<div>
+<div className={styles.course}>
     <div><h1>{course1}</h1></div>
     <div><h1>{course2}</h1></div>
     <div><h1>{course3}</h1></div>
