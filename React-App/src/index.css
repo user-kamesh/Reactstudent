@@ -7,15 +7,17 @@
     margin: 0;
     padding: 0;
     /* box-sizing: border-box; */
-    background-color: #d8d4d4;
+    background-color: #b4b0b007;
 }
 .one,.two,.three,.four,.five,.six{
-  background-color: #e0a9d4;
-  /* background-color: lightblue; */
+  background-color: #a17097;
     display: flex;
     justify-content: center;
     align-items: center;
     font-size: 25px;
+    border: 3px solid black;
+    border-radius: 10px;
+    padding: 10px;
 }
 
 .container {

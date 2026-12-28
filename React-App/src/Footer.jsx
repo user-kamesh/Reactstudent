@@ -3,26 +3,30 @@ function Footer(){
 
 let footerStyle={
     backgroundColor:"#969295",
-    marginTop: "auto",
-    padding:"15px",
-    height:"20px",
-    paddingBottom:"45px",
     marginBottom:"0px",
     
 }
 
 let pstyle={
      backgroundColor:"#969295",
-    textAlign:"center",
-    paddingTop:"0px",
-    color:"white",
-paddingBottom:"20px",
     color:"black",
+    padding:"5px",
+}
+let pstyle1={
+    textAlign:"right",
+    margin:"10px 20px 20px 200px",
 }
 
     return(
         <footer style={footerStyle}>
-            <p style={pstyle}> Copyright 2027 StudentAPP</p>
+            
+            <p style={pstyle1}> Copyright 2027 StudentAPP</p><p style={pstyle}>instagram</p>
+            <table>
+                <tr><p style={pstyle}>Github</p></tr><tr> <p style={pstyle}>Twitter</p></tr><tr><p style={pstyle}>Linkedin</p></tr><tr>    <p style={pstyle}>facebook</p></tr>
+            </table>
+          
+            
+        
         </footer>
     )
 }

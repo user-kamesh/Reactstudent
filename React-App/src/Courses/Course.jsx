@@ -10,18 +10,18 @@ const course6="ArtificialIntelligence";
 function Course(){
     return(
 <div className={styles.course}>
-    <div className='one'><h1>{course1}</h1>
+    <div className='one'><h6>{course1}</h6>
        <button>Register</button></div>
 
-    <div className='two'><h1>{course2}</h1>
+    <div className='two'><h6>{course2}</h6>
     <button>Register</button></div>
-    <div className='three'><h1>{course3}</h1>
+    <div className='three'><h6>{course3}</h6>
     <button>Register</button></div>
-    <div className='four'><h1>{course4}</h1>
+    <div className='four'><h6>{course4}</h6>
     <button>Register</button></div>
-    <div className='five'><h1>{course5}</h1>
+    <div className='five'><h6>{course5}</h6>
     <button>Register</button></div>
-    <div className='six'><h1>{course6}</h1>
+    <div className='six'><h6>{course6}</h6>
     <button>Register</button></div>
 </div>
     );
