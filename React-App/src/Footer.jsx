@@ -3,8 +3,6 @@ function Footer(){
 
 let footerStyle={
     backgroundColor:"#969295",
-    marginBottom:"0px",
-    
 }
 
 let pstyle={

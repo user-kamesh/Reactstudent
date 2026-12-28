@@ -1,7 +1,8 @@
 
 function navbar(){
     return(
-        <nav>
+       <div className="Navigation"> <nav>
+           
             <h1>StudentAPP</h1>
             <p>Welcome to the StudentAPP</p>
             <div>
@@ -12,7 +13,7 @@ function navbar(){
 
 
             </div>
-        </nav>
+        </nav></div>
     );
 }
 export default navbar

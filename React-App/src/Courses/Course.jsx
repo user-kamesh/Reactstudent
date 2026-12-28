@@ -10,19 +10,39 @@ const course6="ArtificialIntelligence";
 function Course(){
     return(
 <div className={styles.course}>
-    <div className='one'><h6>{course1}</h6>
-       <button>Register</button></div>
 
-    <div className='two'><h6>{course2}</h6>
-    <button>Register</button></div>
-    <div className='three'><h6>{course3}</h6>
-    <button>Register</button></div>
-    <div className='four'><h6>{course4}</h6>
-    <button>Register</button></div>
-    <div className='five'><h6>{course5}</h6>
-    <button>Register</button></div>
-    <div className='six'><h6>{course6}</h6>
-    <button>Register</button></div>
+    <div className={styles.one}>
+        <h4>{course1}</h4>
+       <button className={styles.button}>Register</button>
+    </div>
+
+    <div className={styles.one}>
+        <h4>{course2}</h4>
+    <button className={styles.button}>Register</button>
+    </div>
+
+    <div className={styles.one}>
+        <h4>{course3}</h4>
+    <button className={styles.button}>Register</button>
+    </div>
+
+    <div className={styles.one}>
+        <h4>{course4}</h4>
+    <button className={styles.button}>Register</button>
+    </div>
+
+    <div className={styles.one}>
+        <h4>{course5}</h4>
+    <button className={styles.button}>Register</button>
+    </div>
+
+    <div className={styles.one}>
+        <h4>{course6}</h4>
+    <button className={styles.button}>Register</button>
+    </div>
+
+    
+
 </div>
     );
 }

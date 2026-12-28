@@ -1,10 +1,45 @@
-.course{
-    background-color: #e0a9d4;
-    min-height: 45vh;
-    padding:70px;
+.course {
+    background-color: #b0c5f3;
     display: grid;
-    grid-template-columns: repeat(3, 1fr);
-    grid-template-rows: repeat(3, 100px);
+    grid-template-columns: repeat(6, 1fr);
     gap: 10px;
+    margin: 10px 0px 10px 0px;
+    padding: 10px;
+    height: 50vh;
+}
+
+.one {
+    background-color:rgb(2, 36, 99,0.5);
+    color: white;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    border: 1px solid black;
+    border-radius: 10px;
+    padding: 10px;
+    height: 150px;
+    width:170px
+}
+.one:hover{
+    background-color: #06187a;
+    transition-duration: 1s;
+}
+.button{
+ 
+    background-color: rgba(181, 180, 184, 0.733);  
+    border:none;
+    width: 150px;
+    height: 30px;
+    border-radius: 10px;
     
+}
+.button:hover{
+    background-color: #fcf9f9;
+    transition-duration: 0.5s;
+}
+h4{
+    font-family:'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    font-size: medium;
+    padding:10px;
 }
