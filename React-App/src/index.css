@@ -1,30 +1,50 @@
 .Navigation{
     position:sticky;
     top:0;
-    background-color: rgba(8, 79, 172, 0.9);
+    background-color: rgba(3, 38, 83);
     margin:0;
     padding:0;
-    color:rgb(255, 145, 0);
+    color:rgb(255, 255, 255);
+  
     
 }
+.btngrid{
+    display: grid;
+    grid-template-columns: repeat(2,1fr);
+    padding:20px;
+}
+.btn{
+    display: grid;
+    grid-template-columns: repeat(3,1fr);
+}
+
+
+.primary,.outline{
+    background-color: rgba(248, 242, 242, 0.795);
+    height: 50px;
+    width:190px;
+    justify-content: center;
+    align-items: center;
+    border-radius: 10px;
+    border: none;
+    font-family:'Times New Roman', Times, serif;
+    font-size: larger;
+
+}
+
 * {
     margin: 0;
     padding: 0;
     box-sizing: border-box;
     
 
-}
-* {
-    margin: 0;
-    padding: 0;
-    box-sizing: border-box;
 }
 
 .news-ticker {
     display: flex;
     align-items: center;
-    height: 45px;
-    background: #111111b6;
+    height: 40px;
+    background:rgba(255, 254, 254, 0.342);
     color: rgb(0, 0, 0);    
     width: 100%;
     margin: 0;
@@ -33,7 +53,7 @@
 }
 
 .breaking {
-    background:rgba(255, 255, 255, 0.74);
+    background:rgb(230, 4, 4);
     padding: 14px 20px;
     font-weight: bold;
     white-space: nowrap;
@@ -53,7 +73,7 @@
     animation: news 25s linear infinite;
     font-size: 16px;
     font-weight: bold;
-    color:white;
+    color:rgb(243, 247, 4);
 }
 
 @keyframes news {
@@ -68,4 +88,7 @@
 
 .news-ticker:hover .ticker-text {
     animation-play-state:initial;
+}
+a{
+    padding:20px;
 }

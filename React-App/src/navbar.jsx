@@ -2,14 +2,20 @@
 function navbar(){
     return(
        <div className="Navigation"> <nav>
-           
+        <div className="btngrid">  <div> 
             <h1>StudentAPP</h1>
-            <p>Welcome to the StudentAPP</p>
-            <div>
-                
-<button class="btn btn-primary">Login</button>
-<button class="btn btn-outline">SignUp</button>
+            <p>Welcome to the StudentAPP</p></div>
 
+            <div className="btn">
+                
+<button class="primary">Login</button>
+
+<button class="outline">SignUp</button>
+<div>
+<a>Home  </a><a> About</a>
+</div>
+
+</div> 
 
 
             </div>
