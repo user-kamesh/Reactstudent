@@ -3,13 +3,17 @@
     display: grid;
     grid-template-columns: repeat(6, 1fr);
     gap: 10px;
-    margin: 10px 0px 10px 0px;
+    margin: 0px 0px 10px 0px;
     padding: 10px;
-    height: 50vh;
+    height: 100vh;
+    background-image: url(bgimg2.jpeg);
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
 }
 
 .one {
-    background-color:rgb(2, 36, 99,0.5);
+    background-color:rgb(247, 247, 248,0.2);
     color: white;
     display: flex;
     flex-direction: column;
@@ -17,12 +21,14 @@
     align-items: center;
     border: 1px solid black;
     border-radius: 10px;
-    padding: 10px;
-    height: 150px;
-    width:170px
+    padding-top: 8px;
+    height: 250px;
+    width:170px;
+    margin-top:10px;
+    
 }
 .one:hover{
-    background-color: #06187a;
+    background-color:rgba(63, 60, 60, 0.966);
     transition-duration: 1s;
 }
 .button{
@@ -42,4 +48,5 @@ h4{
     font-family:'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
     font-size: medium;
     padding:10px;
+    margin-top:0px;
 }

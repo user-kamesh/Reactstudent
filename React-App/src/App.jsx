@@ -10,7 +10,7 @@ function App() {
    <>
       <Navbar></Navbar>
       <Course></Course>
-      <Footer></Footer>
+      {/* <Footer></Footer> */}
 
 </>
 
