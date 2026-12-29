@@ -1,5 +1,4 @@
 import styles from './Course.module.css';
-
 const course1="FrontEnd-Development";
 const course2="BackEnd-Development";
 const course3="FullStack-Development";

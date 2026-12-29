@@ -1,6 +1,5 @@
 function items(props){
     return(
-    
 <div className="props">
     <h2>{props.name}</h2>
     <h3>{props.details}</h3>
@@ -9,5 +8,18 @@ function items(props){
 </div>
     );
 }
+items.defaultProps={
+    name :"course",
+    details :"full course",
+    duration :"6 months"
+}
+
+//types
+items.PropTypes = {
+    name: "string",
+    details: "string",
+    duration: "string"
+}
+
 
 export default items;
