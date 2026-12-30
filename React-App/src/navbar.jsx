@@ -1,5 +1,12 @@
 
 function navbar(){
+let count = 0;
+
+function clicked(){
+    count++;
+    console.log(count);
+}
+
     return(
        <div className="Navigation"> <nav>
         <div className="btngrid">  <div> 
@@ -8,9 +15,8 @@ function navbar(){
 
             <div className="btn">
                 
-<button class="primary">Login</button>
-
-<button class="outline">SignUp</button>
+<button className="primary" onClick={clicked}>Login</button>
+<button className="outline">SignUp</button>
 <div>
 <a>Home  </a><a> About</a>
 </div>
@@ -21,11 +27,11 @@ function navbar(){
             </div>
         </nav>
         
-        <div class="news-ticker">
-    <div class="breaking">Notice:</div>
+        <div className="news-ticker">
+    <div className="breaking">Notice:</div>
 
-    <div class="ticker">
-        <div class="ticker-text">
+    <div className="ticker">
+        <div className="ticker-text">
             Latest Courses   |
             Important Announcements  |
             Technology Courses  |
